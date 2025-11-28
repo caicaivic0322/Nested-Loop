@@ -1,0 +1,5 @@
+{
+  "name": "CppLoopVisualizer",
+  "description": "Interactive visualization of C++ nested loops, memory states, and algorithms.",
+  "requestFramePermissions": []
+}
